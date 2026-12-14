@@ -1,0 +1,27 @@
+# Środowisko conda dla projektu "B_mu_mu_signal_classifier".
+#
+# Utworzenie środowiska (jednorazowo, z głównego folderu projektu):
+#     conda env create -f environment.yml
+# Włączenie środowiska (za każdym razem przed uruchomieniem plików projektu):
+#     conda activate signal_classifier
+# Aktualizacja po zmianie tego pliku:
+#     conda env update -f environment.yml --prune
+
+
+
+name: signal_classifier
+channels:
+  - conda-forge
+dependencies:
+  - python = 3.12
+  - ipykernel           
+  - numpy >= 2.4
+  - pandas >= 3.1.2
+  - uproot >= 5         
+  - matplotlib >= 3.9
+  - mplhep >= 1.4.0
+  - scikit-learn >= 1.5
+  - xgboost >= 2.0
+  - lightgbm >= 4.5
+  - keras >= 3
+  - tensorflow >= 2.18  
